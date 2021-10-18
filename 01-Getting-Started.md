@@ -6,7 +6,7 @@ To work with COMPAS FEA 1 you need the following software:
 
 ## Installation
 
-01. Download [Anaconda for CPython distribution](https://www.anaconda.com/distribution/). Execute the .exe file and follow the instructions.
+01. Download [Anaconda for CPython distribution](https://www.anaconda.com/distribution/). Execute the .exe file and follow the instructions.<br> <br>
 [<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.1.png
 ">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.1.png)
 
