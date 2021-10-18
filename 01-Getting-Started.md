@@ -1,3 +1,4 @@
+> **Requirements**: Rhino and Abaqus must be installed. 
 
 ## Installation of COMPAS FEA 1
 
@@ -5,7 +6,7 @@
 You find Rhino and Abaqus are to be installed according to the instructions for 
 
 
-> **NOTE**: In order to allow ANSYS APDL to access User defined Materials, you must select the option `ANSYS Customization Files` during the installation of ANSYS APDL
+
 
 01. Open the `advanced system settings` on your computer (you may need admin rights). Then click on `Environment Variables`.<br> <br> 
 [<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg)
