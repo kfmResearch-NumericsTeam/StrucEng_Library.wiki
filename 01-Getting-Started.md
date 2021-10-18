@@ -1,6 +1,8 @@
 
 ## Installation of COMPAS FEA 1
-01. Donwload
+
+01. Install Rhino and Abaqus
+You find Rhino and Abaqus are to be installed according to the instructions for 
 
 
 > **NOTE**: In order to allow ANSYS APDL to access User defined Materials, you must select the option `ANSYS Customization Files` during the installation of ANSYS APDL
