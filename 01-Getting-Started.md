@@ -48,7 +48,7 @@ BILD 1.10
 In the Rhino Python Editor under Tools → Options, open the Python options and use the Add to search path button to select the src folder from the directory in which the compas package is stored. Repeat the same for the folder src from the compas_fea package 
 BILD 1.11
 
-09.
+## Example
 
 
 
