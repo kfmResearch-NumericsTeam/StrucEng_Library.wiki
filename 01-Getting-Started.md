@@ -4,7 +4,7 @@ To work with COMPAS FEA 1 you need the following software:
 * Abaqus
 * Rhino
 
-> **NOTE**: A comprehensive guide for working with COMPASand COMPAS FEA 1 can be found under the following [Link](https://compas.dev/compas_fea/latest/).
+> **NOTE**: A comprehensive guide for working with COMPAS and COMPAS FEA 1 can be found under the following [Link](https://compas.dev/compas_fea/latest/).
 
 ## Installation
 
