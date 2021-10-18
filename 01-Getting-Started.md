@@ -22,7 +22,34 @@ BIld 1.5
 04. Optional features eshPy, Vtk, PyQt5, and PyOpenGl
 Open the Anaconda prompt as described in step 3. To install the MeshPy, Vtk, PyQt5 and PyOpenGl packages, enter the following commands and confirm with [Enter]:
 
-* **conda install –c conda-forge meshpy
-* **conda install –c conda-forge vtk
-* **conda install –c anaconda pyqt
-* **conda install –c anaconda pyopengl 
+* conda install –c conda-forge meshpy
+* conda install –c conda-forge vtk
+* conda install –c anaconda pyqt
+* conda install –c anaconda pyopengl 
+
+05. Download COMPAS and COMPAS FEA 1
+Download the compas main library and the add on for compas related to FEA from this [Link] (https://github.com/compas-dev). 
+BILD 1.6
+For both clone or download the Zip file. Save and unzip the files on your computer.
+BILD 1.7
+
+06. Install COMPAS
+Open Anaconda Prompt (as administrator) and type in  conda config --add channels conda-forge and confirm with Enter. Then enter conda install COMPAS
+and again confirm with [Enter]. Compas will now be installed.
+BILD 1.8
+
+07. Add the src folder to the PYTHONPATH
+In the extended system properties click on Environment Variables and define a new system variable with New. Enter PYTHONPATH as the name variable and the directory of the src folder from the compas_fea package as the value variable. The folder src can be found in the corresponding directory in which the package (compas_fea) is stored. Then confirm everything with [OK] 
+BILD 1.9
+
+08. Add the src Folger to the Pythonscript Folder in Rhino
+Open Rhino. Under Tools → PythonScript → Edit (the Rhino Python Editor will open)
+BILD 1.10
+In the Rhino Python Editor under Tools → Options, open the Python options and use the Add to search path button to select the src folder from the directory in which the compas package is stored. Repeat the same for the folder src from the compas_fea package 
+BILD 1.11
+
+09.
+
+
+
+
