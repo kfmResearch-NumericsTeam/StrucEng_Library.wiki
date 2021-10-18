@@ -56,23 +56,29 @@ To work with COMPAS FEA 1 you need the following software:
 ## Example
 A few example can be found under the following [Link](https://compas.dev/compas_fea/latest/examples.html). In the following the instaalltion proceedere will be tested using the example [mesh_strip](https://compas.dev/compas_fea/latest/examples/mesh_strip_rhino.html). 
 
-01. Open Rhino and go to File → Import. 
-BILD 1.12
+01. Open Rhino and go to File → Import.  <br> <br>
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.12.png
+">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.12.png)
 
-02. Navigate to the data folder in your compas_fea folder and open the file mesh_strip.3dm.
-Bild 1.13
+02. Navigate to the data folder in your compas_fea folder and open the file mesh_strip.3dm.<br> <br>
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.13.png
+">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.13.png)
 
-03. Delete the Layers step_load-um and step_load-smises
-Bild 1.14
+03. Delete the Layers step_load-um and step_load-smises. <br> <br>
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.14.png
+">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.14.png)
 
-04. Got to Tools → PythonScript → Edit to open the Rhino Python Edirot
-Bild 1.15
+04. Got to Tools → PythonScript → Edit to open the Rhino Python Edirot <br> <br>
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.15.png
+">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.15.png)
 
-05. Open the Python file mesh_strip_rhino.py in the examples folder in your compas_fea folder. 
-BILD 1.17
+05. Open the Python file mesh_strip_rhino.py in the examples folder in your compas_fea folder.  <br> <br>
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.16.png
+">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.16.png)
 
-06. Klick the play button (Start Debugging). The analysis start. If everything works fine the layers step_load-um and step_load-smises will occur in the layer list
-Bild 1.18
+06. Klick the play button (Start Debugging). The analysis start. If everything works fine the layers step_load-um and step_load-smises will occur in the layer list. <br> <br>
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.17.png
+">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.17.png)
 
 
 
