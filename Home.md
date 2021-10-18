@@ -1,1 +1,2 @@
-Welcome to the StrucEng_Library wiki!
+## Welcome to the StrucEng Library wiki
+This is the documentation of the 'StrucEng Library' for COMPAS FEA.
