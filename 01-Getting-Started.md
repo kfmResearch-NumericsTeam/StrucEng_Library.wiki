@@ -54,6 +54,25 @@ To work with COMPAS FEA 1 you need the following software:
 ">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.11.png)
 
 ## Example
+A few example can be found under the following [Link](https://compas.dev/compas_fea/latest/examples.html). In the following the instaalltion proceedere will be tested using the example [mesh_strip](https://compas.dev/compas_fea/latest/examples/mesh_strip_rhino.html). 
+
+01. Open Rhino and go to File → Import. 
+BILD 1.12
+
+02. Navigate to the data folder in your compas_fea folder and open the file mesh_strip.3dm.
+Bild 1.13
+
+03. Delete the Layers step_load-um and step_load-smises
+Bild 1.14
+
+04. Got to Tools → PythonScript → Edit to open the Rhino Python Edirot
+Bild 1.15
+
+05. Open the Python file mesh_strip_rhino.py in the examples folder in your compas_fea folder. 
+BILD 1.17
+
+06. Klick the play button (Start Debugging). The analysis start. If everything works fine the layers step_load-um and step_load-smises will occur in the layer list
+Bild 1.18
 
 
 
