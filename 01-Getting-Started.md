@@ -1,12 +1,13 @@
 
 ## Requirements
 To work with COMPAS FEA 1 you need the following software:
+* Compas and Compas FEA 1
 * Abaqus
 * Rhino
 
-> **NOTE**: A comprehensive guide for working with COMPAS and COMPAS FEA 1 can be found under the following [Link](https://compas.dev/compas_fea/latest/).
+> **NOTE**: An official guide for working with COMPAS and COMPAS FEA 1 can be found under the following [Link](https://compas.dev/compas_fea/latest/).
 
-## Installation
+## Installation of Compas and Compas FEA 1
 
 01. Download [Anaconda for CPython distribution](https://www.anaconda.com/distribution/). Execute the .exe file and follow the instructions.<br> <br>
 [<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Compas/Installation/1.1.png
