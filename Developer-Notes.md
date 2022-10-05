@@ -7,7 +7,7 @@
 
 ### Rhino functions
 
-### Strucutre functions
+### Structurefunctions
 
 ### Ansys functions
 
