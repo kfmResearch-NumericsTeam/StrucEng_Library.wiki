@@ -20,39 +20,39 @@ In the following sections, this three processes are described in detail.
 ### Write the native input file (`.input_generate`)
 ... coming soon ...
 
-#### Heading (`heading.py`)
-... coming soon ...
+#### Heading 
+... coming soon ... method `heading.py`
 
 
-#### Nodes (`nodes.py`)
-... coming soon ...
+#### Nodes
+... coming soon ... method `nodes.py`
 
 
-#### Set (`set.py`)
-... coming soon ...
+#### Set
+... coming soon ... method `set.py`
 
 
-#### Elements (`elements.py`)
-... coming soon ...
+#### Elements
+... coming soon ... method `elements.py`
 
 
-#### Sets (`sets.py`)
-... coming soon ...
+#### Sets
+... coming soon ... method `sets.py`
 
 
-#### Materials (`materials.py`)
-... coming soon ...
+#### Materials
+... coming soon ... method `materials.py`
 
 
-#### Boundary Conditions (`bcs.py`)
-... coming soon ...
+#### Boundary Conditions
+... coming soon ... method `bcs.py`
 
 
-#### Steps (`steps.py`)
-... coming soon ...
+#### Steps
+... coming soon ... method `steps.py`
 
-#### Results (`results.py`)
-... coming soon ...
+#### Results
+... coming soon ... method `results.py`
 
 ### Send the input file (`.launch_process`)
 ... coming soon ...
