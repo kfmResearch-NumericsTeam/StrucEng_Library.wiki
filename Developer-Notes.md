@@ -2,7 +2,7 @@
 
 ## Compas and compas fea structure
 ... see compas.dev and compas.dev/comnpas_fea...
-
+(https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg)
 ## Backend Ansys MAPDL
 
 ### Rhino functions
