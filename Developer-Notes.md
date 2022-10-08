@@ -61,18 +61,9 @@ In the following sections, this three processes are described in detail.
 ... coming soon ...
 
 
-
-
-
-
-
-... descrpition coming soon ...
-
-
-- description of the specific functions of the backend Ansys MAPDL
-
 ## StrucEng_Lib
-- description of the specific functions of the StrucEng_Lib
+The following sections shows how the StrucEng_Lib is used within the workflow of the Compas FEA package when using ANSYS MAPDL. 
+... coming soon ...
 
 
 # Change log 
