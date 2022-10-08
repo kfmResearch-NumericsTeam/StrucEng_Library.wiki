@@ -1,7 +1,7 @@
-# Basics
+# Structure
 
-## Coompas structure
-
+## Compas and compas fea structure
+... see compas.dev and compas.dev/comnpas_fea...
 
 ## Backend Ansys MAPDL
 
