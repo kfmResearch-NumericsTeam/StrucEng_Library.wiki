@@ -1,7 +1,7 @@
 # Structure
 
 ## Compas and compas fea structure
-... see compas.dev and compas.dev/comnpas_fea for more details and the description of the functionalities, functions and workflow.
+See compas.dev and compas.dev/comnpas_fea for more details and descriptions of the Compas/Compas FEA functionalities, functions and workflows.
 
 <img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/StrucEng_Lib/Ablaufschema.png">
 
