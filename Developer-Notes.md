@@ -8,8 +8,8 @@ See compas.dev and [Compas](compas.dev) and [Compas FEA](compas.dev/comnpas_fea)
 ## Backende Ansys MAPDL
 This section shows how the backend Ansys MAPD is implemented in the Compas FEA framework. The following functions (red in figure 1) are add to the Compas FEA package (Remark: Do not change or adjust other functions from compas FEA)
 
-### Main Control file (`ansys_sel.py`)
-This file mainly includes in sequence the following three processes (functions), wich are called by the Strucutre object from Compas FEA package:
+### Main Control file 
+The file `ansys_sel.py` mainly includes in sequence the following three processes (functions), wich are called by the Strucutre object from Compas FEA package:
 
 * Write the native input file for ANSYS MAPDL with the method `.input_generate`
 * Send the input file to ANSYS MAPDL solver for analysis with method `.launch_process`
@@ -17,8 +17,8 @@ This file mainly includes in sequence the following three processes (functions),
 
 In the following sections, this three processes are described in detail.
 
-### Write the native input file (`.input_generate`)
-... coming soon ...
+### Write the native input file 
+... coming soon ... method `.input_generate`
 
 #### Heading 
 ... coming soon ... method `heading.py`
@@ -54,12 +54,11 @@ In the following sections, this three processes are described in detail.
 #### Results
 ... coming soon ... method `results.py`
 
-### Send the input file (`.launch_process`)
-... coming soon ...
+### Send the input file
+... coming soon ... method `.launch_process`
 
-### Extract the data and return them (`.extract_data`)3
-... coming soon ...
-
+### Extract the data and return
+... coming soon ... method `.extract_data`
 
 ## StrucEng_Lib
 The following sections shows how the StrucEng_Lib is used within the workflow of the Compas FEA package when using ANSYS MAPDL. 
