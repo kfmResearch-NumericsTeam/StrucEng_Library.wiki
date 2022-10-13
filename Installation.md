@@ -39,7 +39,7 @@ StrucEngLib Plugin includes a dependency installer. Type command `StrucEngLibIns
 
 [[https://user-images.githubusercontent.com/2311941/178495158-084905fd-e5df-4ed0-9be8-1f497a0a59d7.png|width=500px]]
 
-- 1. Select the home directory of anaconda. If anaconda is not installed, it must be downloaded and installed first (i.e. press browse website, select [64-Bit Graphical Installer (594 MB)](https://repo.anaconda.com/archive/Anaconda3-2022.05-Windows-x86_64.exe), default options are sufficient).
+- 1. Select the home directory of anaconda. If anaconda is not installed, it must be downloaded and installed first (i.e. press browse website, select [64-Bit Graphical Installer (594 MB)](https://repo.anaconda.com/archive/Anaconda3-2022.05-Windows-x86_64.exe) -> see installation proceedere in the next sections below).
 - 2. Press Install, StrucEngLib Plugin will use conda to create a new virtual environment, and install compas, compas-fea and sandwichmodel.
 - 3. With 'Test Import', the python dependencies can be checked. Upon failure, an error message is shown.
 - The installer will use compas to install python dependencies into Rhino's include directory `%AppData%\McNeel\Rhinoceros\7.0\scripts` [See installer commands](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/blob/master/StrucEngLib/EmbeddedResources/install.bat).
