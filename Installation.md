@@ -46,7 +46,7 @@ StrucEngLib Plugin includes a dependency installer. Type command `StrucEngLibIns
 - Compas/ Compas Fea no longer recommends to set %PYTHONPATH% variable. Additionally, if you changed Rhino's Modules Search Path in Python Editor, please remove them [Source](https://compas.dev/compas_fea/latest/gettingstarted/installation.html). StrucEngLib Plugin installer will take care of python dependencies. 
 
 ### Required Python packages
-... coming soon ...
+All required python packages for the StrucEng Library are fundamental packeges and are installed during your python installation.
 
 ### Installation of Anaconda prompt
 ... coming soon ...
