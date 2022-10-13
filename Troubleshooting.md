@@ -1,3 +1,9 @@
+## General hints
+If there is any problem in executing code in Rhino try the following:
+* Make sure that your Rhino version is up to date
+* Close Rhino and start again
+* Close all applications and restart your computer
+
 ## AttributeError: 'NoneType' object has no attribute 'Id'
 This is a bug from Rhino side,  whenever a user re-open another 3dm file, All Python Command Plugins including RV2 start to disfunction. So if you need to open a new file, you will have to always restart Rhino first. [Source](https://web.archive.org/web/20220718101958/https://blockresearchgroup.gitbook.io/rv2/documentation/known-issues).
 
