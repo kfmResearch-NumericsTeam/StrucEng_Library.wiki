@@ -1,4 +1,4 @@
-# Structure
+# Code Structure
 
 ## Compas and compas fea structure
 See compas.dev and [Compas](compas.dev) and [Compas FEA](compas.dev/comnpas_fea) for more details and descriptions of functionalities, functions and workflows.
